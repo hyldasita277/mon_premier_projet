@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<title>Convertisseur</title>
+</head>
+<body>
+<h1>Convertisseur Dollars en Francs</h1>
+<p>Montant en dollars :</p>
+<input type="number" id="dollars">
+<p>Taux (1 dollar = combien de francs) :</p>
+<input type="number" id="taux" value="2350">
+<br><br>
+<button onclick="convertir()">Convertir</button>
+<h2 id="resultat"></h2>
+<script>
+function convertir() {
+  let d = document.getElementById("dollars").value;
+  let t = document.getElementById("taux").value;
+  let r = d * t;
+  document.getElementById("resultat").innerText = r + " FC";
+}
+</script>
+</body>
+</html>
+<style>
+body { background-color: lightblue; font-family: Arial; text-align: center; }
+h1 { color: darkblue; }
+button { background-color: blue; color: white; padding: 10px 20px; font-size: 18px; }
+input { padding: 8px; font-size: 16px; }
+</style>
+
